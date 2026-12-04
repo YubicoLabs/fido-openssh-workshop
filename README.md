@@ -1,6 +1,11 @@
 # FIDO OpenSSH Workshop
 A Workshop on using FIDO Security Keys with OpenSSH.
 
+> [!IMPORTANT]
+> **At the live workshop?** Open the **[follow-along guide](japan/README.md)**. It has every command from the slides, and you do not need Docker or Python for it.
+>
+> The rest of this page is for the longer, self-paced exercises.
+
 OpenSSH has built-in support for FIDO security keys since version 8.2 (released in 2020).
 This means you can protect your SSH private keys using USB security keys,
 similar to how this can be done with OpenPGP smart cards and cryptographic tokens that support PKCS#11.
